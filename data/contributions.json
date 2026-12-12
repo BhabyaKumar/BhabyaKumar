@@ -1,6 +1,6 @@
 {
   "username": "BhabyaKumar",
-  "total_contributions": 49,
+  "total_contributions": 41,
   "days": [
     {
       "date": "2025-12-07",
@@ -1244,8 +1244,8 @@
     },
     {
       "date": "2026-08-12",
-      "count": 2,
-      "level": 1
+      "count": 0,
+      "level": 0
     },
     {
       "date": "2026-08-13",
@@ -1639,8 +1639,8 @@
     },
     {
       "date": "2026-10-30",
-      "count": 6,
-      "level": 3
+      "count": 0,
+      "level": 0
     },
     {
       "date": "2026-10-31",
@@ -1729,7 +1729,7 @@
     },
     {
       "date": "2026-11-17",
-      "count": 9,
+      "count": 8,
       "level": 4
     },
     {
@@ -1851,6 +1851,11 @@
       "date": "2026-12-11",
       "count": 0,
       "level": 0
+    },
+    {
+      "date": "2026-12-12",
+      "count": 1,
+      "level": 1
     }
   ]
 }
